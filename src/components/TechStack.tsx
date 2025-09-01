@@ -21,6 +21,10 @@ const TechStack = () => {
   {
     title: "Tools & IDEs",
     items: "Code Composer Studio, IAR Embedded Workbench, Lauterbach, STM32CubeIDE, MPLAB X, JTAG debuggers"
+  },
+  {
+    title: "Debug & Validation Tools",
+    items: " Oscilloscopes, Logic Analyzers, RF Spectrum Analyzers, Lauterbach Trace32, In-Circuit Emulators"
   }
 ];
 
